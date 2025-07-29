@@ -9676,7 +9676,8 @@ class _CalendarViewState extends State<_CalendarView>
           widget.calendar.timeSlotViewSettings,
           isTimelineView,
           widget.visibleDates,
-          widget.calendar.todayHighlightColor ??
+          widget.calendar.indicatorColor ??
+              widget.calendar.todayHighlightColor ??
               widget.calendarTheme.todayHighlightColor,
           _isRTL,
           _currentTimeNotifier,

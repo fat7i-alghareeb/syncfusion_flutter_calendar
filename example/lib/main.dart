@@ -35,7 +35,7 @@ class _MyHomePageState extends State<MyHomePage> {
           children: [
             Expanded(
               child: SfCalendar(
-                view: CalendarView.month,
+                view: CalendarView.day,
                 showNavigationArrow: true,
                 headerStyle: const CalendarHeaderStyle(
                   backgroundColor: Colors.white,
@@ -80,10 +80,6 @@ class _MyHomePageState extends State<MyHomePage> {
                 todayHighlightColor: Colors.red, // primary color
                 todayBorderRadius: 10,
                 showCurrentTimeIndicator: false,
-                appointmentBuilder: (BuildContext context,
-                    CalendarAppointmentDetails calendarAppointmentDetails) {
-                  return const Text('siiiiiiii');
-                },
 
                 //* day
               ),
@@ -140,7 +136,7 @@ class MeetingDataSource extends CalendarDataSource {
 
   @override
   bool isAllDay(int index) {
-    return _getMeetingData(index).isAllDay;
+    return true;
   }
 
   Meeting _getMeetingData(int index) {

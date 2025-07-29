@@ -167,6 +167,7 @@ class SfCalendar extends StatefulWidget {
     this.headerHeight = 40,
     this.viewHeaderHeight = -1,
     this.todayHighlightColor,
+    this.indicatorColor,
     this.todayTextStyle,
     this.cellBorderColor,
     this.backgroundColor,
@@ -1153,6 +1154,7 @@ class SfCalendar extends StatefulWidget {
   ///
   /// ```
   final Color? todayHighlightColor;
+  final Color? indicatorColor;
 
   /// The text style for the today text in [SfCalendar].
   ///
